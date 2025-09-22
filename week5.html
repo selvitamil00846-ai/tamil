@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>jQuery Example</title>
+  <!-- Import jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<p id="myPara">This is a paragraph</p>
+<button id="btn">Click Me</button>
+
+<script>
+  $(document).ready(function(){
+    $("#btn").click(function(){
+      $("#myPara").hide();  // Hides the paragraph
+    });
+  });
+</script>
+
+</body>
+</html>
